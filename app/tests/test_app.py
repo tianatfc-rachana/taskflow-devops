@@ -23,7 +23,7 @@ def app(tmp_path):
         {
             "TESTING": True,
             "SQLALCHEMY_DATABASE_URI": f"sqlite:///{tmp_path / 'test.db'}",
-            "APP_VERSION": "test",
+            "APP_VERSION": "BROKEN",
         }
     )
     yield application
